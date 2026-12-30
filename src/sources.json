@@ -1,0 +1,422 @@
+{
+  "1": {
+    "type": "车型",
+    "title": "太平洋汽车 · 标轴与长轴对照",
+    "scope": "车身尺寸对比表，区分北京奔驰 GLC 与 GLC L。",
+    "url": "https://m.pcauto.com.cn/x/1328/13282043.html"
+  },
+  "2": {
+    "type": "原厂",
+    "title": "Mercedes-Benz USA · 2018 GLC",
+    "scope": "美规画册，PDF 第 6、19 页。只对照动力架构，不取美规轮胎或马力数字。",
+    "url": "https://www.mbusa.com/content/dam/mb-nafta/us/brochures/pdf/2018_GLC.pdf"
+  },
+  "3": {
+    "type": "原厂",
+    "title": "Mercedes-Benz · 2018 年 3 月 X253 用户手册",
+    "scope": "国际英语版；按章节查看乘员保护、ABS、ESP、4ETS、4MATIC、驻车与胎压。手册含选装。",
+    "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lb/pdf/mercedes-glc-suv-2018-march-x253-comand-owners-manual-1.pdf"
+  },
+  "4": {
+    "type": "原厂",
+    "title": "Mercedes-Benz USA · X253 发布技术说明",
+    "scope": "发布版 GLC 300，PDF 第 4、7–9 页：钢铝结构、前四后五连杆与四驱；不是中规选装表。",
+    "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/AboutUs/PressReleases/GLC_World_Premiere_USAadaptation_July2015.pdf"
+  },
+  "5": {
+    "type": "车型",
+    "title": "汽车之家 · 2018 款 GLC 300 4MATIC 动感型",
+    "scope": "车型 32236；核对中国标轴版发动机、外廓、轮距、车轮与制动。",
+    "url": "https://car.autohome.com.cn/config/spec/32236.html"
+  },
+  "6": {
+    "type": "车型",
+    "title": "汽车之家 · 2018 款 GLC 300 4MATIC 豪华型",
+    "scope": "车型 32237；与动感型逐列核对。以登记车型、铭牌及随车说明书为准。",
+    "url": "https://car.autohome.com.cn/config/spec/32237.html"
+  },
+  "8": {
+    "type": "配图",
+    "title": "DestinationFearFan · 2018 GLC300 4MATIC",
+    "scope": "Wikimedia Commons，红色实车；不同市场的外观识别，不认定中国配置。",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_GLC300_4MATIC.jpg"
+  },
+  "9": {
+    "type": "技术",
+    "title": "Daimler AG · M 274 四缸汽油机技术导论",
+    "scope": "2012 年 3 月，挪威科技大学域名存档。印刷页 18–25、26–45、46–59；早期 1.6 L 机型，仅作家族原理参考。",
+    "url": "https://www.pvv.ntnu.no/~syljua/merc/M274.pdf"
+  },
+  "10": {
+    "type": "技术",
+    "title": "MBManuals · M274 发动机参数表",
+    "scope": "核对 M274 DE20 LA 的 83 × 92 mm、纵置、直喷与适用车型。非厂方公告。",
+    "url": "https://mbmanuals.com/engines/m274eng.htm"
+  },
+  "11": {
+    "type": "原厂",
+    "title": "Mercedes-Benz · X253 中文救援卡",
+    "scope": "2015–2019 年汽油／柴油 SUV，左舵图。用于辨认约束系统、燃油箱、电池区域；非维修指引。",
+    "url": "https://rk.mb-qr.com/zh/253.9"
+  },
+  "12": {
+    "type": "技术",
+    "title": "Daimler AG · 9G-TRONIC 725.0 系统说明",
+    "scope": "MBUSA 存档，印刷页 6–10、21–22、29–43。齿比与接合表示例为 725.011，不能据此认定具体车辆的子型号。",
+    "url": "https://assets.mbusa.com/vcm/CAC_RAPMD/images/9Gtronicintheworkshop.pdf"
+  },
+  "15": {
+    "type": "原理",
+    "title": "Bosch Mobility · 电子稳定程序 ESP",
+    "scope": "转向意图、轮速、横摆与单轮干预的关系。",
+    "url": "https://www.bosch-mobility.com/en/solutions/driving-safety/electronic-stability-program"
+  },
+  "16": {
+    "type": "原理",
+    "title": "美国能源部 · 内燃机基础",
+    "scope": "四冲程汽油机怎样把燃烧放热转成曲轴功。",
+    "url": "https://www.energy.gov/cmei/vehicles/articles/internal-combustion-engine-basics"
+  },
+  "17": {
+    "type": "原理",
+    "title": "Garrett Motion · 涡轮增压器",
+    "scope": "涡轮和压气机如何共轴工作，气体如何分流。",
+    "url": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works"
+  },
+  "18": {
+    "type": "原理",
+    "title": "Bosch Mobility · ABS 防抱死系统",
+    "scope": "轮速传感器、液压单元、回流泵和调压逻辑。",
+    "url": "https://www.bosch-mobility.com/en/solutions/driving-safety/antilock-braking-system"
+  },
+  "19": {
+    "type": "原理",
+    "title": "How a Car Works · 液压制动",
+    "scope": "踏板、助力器、主缸、液压回路和盘式制动。",
+    "url": "https://www.howacarworks.com/basics/how-the-braking-system-works"
+  },
+  "20": {
+    "type": "原理",
+    "title": "How a Car Works · 转向传动",
+    "scope": "转向柱、齿轮齿条和转向拉杆的机械连接。",
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works"
+  },
+  "21": {
+    "type": "原理",
+    "title": "How a Car Works · 悬架导向",
+    "scope": "独立悬架与防倾杆的受力原理，不用其示例替代 X253 悬架。",
+    "url": "https://www.howacarworks.com/basics/how-car-suspension-works"
+  },
+  "22": {
+    "type": "原理",
+    "title": "How a Car Works · 主减速与差速",
+    "scope": "传动轴、准双曲面或锥齿轮、左右差速与半轴。",
+    "url": "https://www.howacarworks.com/basics/how-the-transmission-works"
+  },
+  "23": {
+    "type": "原理",
+    "title": "How a Car Works · 发电与充电",
+    "scope": "交流发电机、整流和调节电压。",
+    "url": "https://www.howacarworks.com/basics/how-the-charging-system-works"
+  },
+  "24": {
+    "type": "原理",
+    "title": "How a Car Works · 冷却循环",
+    "scope": "水套、散热器、节温器和风扇。首图说明膨胀壶压力盖的弹簧阀原理，不提供本车的开启压力。",
+    "url": "https://www.howacarworks.com/basics/how-an-engine-cooling-system-works"
+  },
+  "25": {
+    "type": "原理",
+    "title": "How a Car Works · 暖风与换气",
+    "scope": "以冷却液余热供暖，风门控制气流。",
+    "url": "https://www.howacarworks.com/basics/how-car-heating-and-ventilation-systems-work"
+  },
+  "26": {
+    "type": "原理",
+    "title": "HELLA Tech World · 汽车空调",
+    "scope": "带膨胀阀制冷回路，高低压侧、冷凝与蒸发。",
+    "url": "https://www.hella.com/techworld/uk/technical/car-air-conditioning/car-air-conditioning"
+  },
+  "27": {
+    "type": "原理",
+    "title": "How a Car Works · 起动机",
+    "scope": "电磁开关、小齿轮和单向离合结构。",
+    "url": "https://www.howacarworks.com/basics/how-the-starting-system-works"
+  },
+  "28": {
+    "type": "原理",
+    "title": "How a Car Works · 车用电路",
+    "scope": "供电、搭铁、开关与保护。",
+    "url": "https://www.howacarworks.com/basics/how-car-electrical-systems-work"
+  },
+  "29": {
+    "type": "原理",
+    "title": "How a Car Works · 弹簧与减振器",
+    "scope": "承载储能与液压阻尼是两种工作。",
+    "url": "https://www.howacarworks.com/basics/how-car-springs-and-dampers-work"
+  },
+  "30": {
+    "type": "原理",
+    "title": "How a Car Works · 气门机构",
+    "scope": "凸轮轮廓、气门开启和回位。",
+    "url": "https://www.howacarworks.com/basics/the-engine-how-the-valves-open-and-close"
+  },
+  "32": {
+    "type": "配图",
+    "title": "EurovisionNim · 2018 X253 4MATIC",
+    "scope": "Wikimedia Commons，澳洲实车。车尾标识不足以分辨动力版，故只展示同年车身。",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_GLC-Class_(X_253)_4MATIC_wagon_(2018-10-12).jpg"
+  },
+  "33": {
+    "type": "配图",
+    "title": "ZeDestructor · M274 发动机舱",
+    "scope": "Wikimedia Commons，W205 C 350 e 右舵车，仅作同族机体外形对照。",
+    "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_M274_W205_C350e.jpg"
+  },
+  "34": {
+    "type": "配图",
+    "title": "Thilo Parg · 9G-TRONIC 剖切展品",
+    "scope": "Wikimedia Commons，带混动组件的展品；仅比较齿轮排和下方控制单元。",
+    "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_9-G-TRONIC-Hybrid.jpg"
+  },
+  "35": {
+    "type": "原理",
+    "title": "Continental · 轮胎尺寸标记",
+    "scope": "名义断面宽度、扁平比、子午线结构和轮辋直径。",
+    "url": "https://www.continental-tires.com/ca/en/tire-knowledge/tire-size"
+  },
+  "36": {
+    "type": "原理",
+    "title": "Bosch Mobility · 电动助力转向",
+    "scope": "单小齿轮方案举例，仅解释驾驶输入与电动助力叠加，不认定实车供应商或电机布置。",
+    "url": "https://www.bosch-mobility.com/en/solutions/steering-systems/electric-power-steering-with-single-pinion-servo-unit"
+  },
+  "37": {
+    "type": "原理",
+    "title": "How a Car Works · 发动机结构",
+    "scope": "气缸体、缸盖、往复运动和曲轴。",
+    "url": "https://www.howacarworks.com/basics/the-engine"
+  },
+  "38": {
+    "type": "原理",
+    "title": "How a Car Works · 自动变速",
+    "scope": "泵轮、涡轮、导轮和行星机构的基本作用。",
+    "url": "https://www.howacarworks.com/basics/how-automatic-gearboxes-work"
+  },
+  "39": {
+    "type": "原理",
+    "title": "How a Car Works · 汽油机做功",
+    "scope": "四冲程和曲柄连杆的力传递。",
+    "url": "https://www.howacarworks.com/basics/the-engine-how-power-is-created"
+  },
+  "40": {
+    "type": "技术",
+    "title": "MotorReviewer · M274 DE20 LA",
+    "scope": "对照 180 kW 版本的车型与 1-3-4-2 点火顺序；不沿用网页维护建议。",
+    "url": "https://www.motorreviewer.com/engine.php?engine_id=176"
+  },
+  "44": {
+    "type": "原理",
+    "title": "How a Car Works · 电动车窗",
+    "scope": "双向电机与升降器的配合。",
+    "url": "https://www.howacarworks.com/bodywork/repairing-an-electric-window"
+  },
+  "45": {
+    "type": "原理",
+    "title": "How a Car Works · 雨刮机构",
+    "scope": "电机、连杆与刮臂，示例非实车布线。",
+    "url": "https://www.howacarworks.com/accessories/fixing-a-windscreen-wiper-motor"
+  },
+  "46": {
+    "type": "原理",
+    "title": "How a Car Works · 驱动轮毂",
+    "scope": "轴承、轮毂和驱动轴的接口。",
+    "url": "https://www.howacarworks.com/transmission/driven-wheel-hubs"
+  },
+  "47": {
+    "type": "原理",
+    "title": "How a Car Works · 玻璃升降机构",
+    "scope": "拉索与导轨、摇臂机构的不同实现。",
+    "url": "https://www.howacarworks.com/bodywork/adjusting-and-replacing-window-winding-mechanisms"
+  },
+  "48": {
+    "type": "配图",
+    "title": "Kolossos · 凸轮轴链传动",
+    "scope": "Wikimedia Commons，链条与链轮的通用实物示例。",
+    "url": "https://commons.wikimedia.org/wiki/File:Nockenwellenantrieb.jpg"
+  },
+  "50": {
+    "type": "配图",
+    "title": "Freonr2 · Garrett GT30 涡轮侧",
+    "scope": "Wikimedia Commons，分离的涡轮与蜗壳，不是原车增压器。",
+    "url": "https://commons.wikimedia.org/wiki/File:Turbo-turbine.jpg"
+  },
+  "51": {
+    "type": "配图",
+    "title": "Ton1~commonswiki · 汽油直喷剖面",
+    "scope": "Wikimedia Commons，BMW 展示件，仅对照喷油器与燃烧室。",
+    "url": "https://commons.wikimedia.org/wiki/File:PetrolDirectInjectionBMW.JPG"
+  },
+  "52": {
+    "type": "配图",
+    "title": "Aconcagua · ZF 差速器",
+    "scope": "Wikimedia Commons，BAUMA 展品，仅对照主减速与差速齿轮。",
+    "url": "https://commons.wikimedia.org/wiki/File:BAUMA_2004_ZF_Differentialgetriebe.jpg"
+  },
+  "53": {
+    "type": "配图",
+    "title": "LaurensvanLieshout · 齿轮齿条转向",
+    "scope": "Wikimedia Commons，通用的转向柱、齿条和拉杆示意。",
+    "url": "https://commons.wikimedia.org/wiki/File:Steer_system.jpg"
+  },
+  "54": {
+    "type": "配图",
+    "title": "Atharv Chandel · 通风制动盘剖面",
+    "scope": "Wikimedia Commons，示意盘帽、摩擦环和内部通道。",
+    "url": "https://commons.wikimedia.org/wiki/File:Ventilated_Plain_(Smooth)_Brake_Rotor_Parts.jpg"
+  },
+  "57": {
+    "type": "原理",
+    "title": "Motorservice · 活塞环",
+    "scope": "气环和油环的密封、传热及刮油作用。",
+    "url": "https://www.ms-motorservice.com/int/en/product-group/7291?site"
+  },
+  "58": {
+    "type": "原理",
+    "title": "GKN Automotive · 等速万向节",
+    "scope": "半轴的内端伸缩和转向侧大转角，示例不指定原车接头型号。",
+    "url": "https://gknautomotive.com/en/aftermarket/portfolio/constant-velocity-joints"
+  },
+  "59": {
+    "type": "原理",
+    "title": "Continental · 轮胎构成",
+    "scope": "胎冠、带束层、帘布、胎侧与胎圈在轮胎中的位置与作用。",
+    "url": "https://www.continental-tires.com/ca/en/tire-knowledge/tire-components"
+  },
+  "60": {
+    "type": "原理",
+    "title": "Stabilus · 侧门限位",
+    "scope": "车门的限位、停留和缓冲功能，产品方案不指代原车。",
+    "url": "https://www.stabilus.com/industries-and-applications/automotive-industry/automotive-gas-spring/side-door"
+  },
+  "61": {
+    "type": "原理",
+    "title": "How a Car Works · 侧门与铰链",
+    "scope": "侧门连接车身的铰链和铰链销。",
+    "url": "https://www.howacarworks.com/bodywork/replacing-a-car-door"
+  },
+  "62": {
+    "type": "原理",
+    "title": "How a Car Works · 铰链与门锁",
+    "scope": "门锁与车身侧锁扣之间的配合。",
+    "url": "https://www.howacarworks.com/bodywork/lubricating-hinges-pedals-and-locks"
+  },
+  "63": {
+    "type": "原理",
+    "title": "How a Car Works · 转向横拉杆与球头",
+    "scope": "横拉杆、球销与转向臂的机械连接。",
+    "url": "https://www.howacarworks.com/steering/refitting-track-rods-and-ball-joints"
+  },
+  "65": {
+    "type": "原理",
+    "title": "小原齿轮 KHK · 行星齿轮系",
+    "scope": "Gear Systems §17.1：齿数关系、行星轮均布条件及分别固定三个构件时的传动方向与速比。实验齿数为教学选取。",
+    "url": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/gear_systems.html"
+  },
+  "66": {
+    "type": "原厂",
+    "title": "奔驰美国 · Intake Line Assembly 技术通告（NHTSA 存档）",
+    "scope": "第 1 页列明美规 2016–2019 GLC 300 / 4MATIC 的相关进气管总成含油气分离器、部分负荷与全负荷通风阀。仅核对组成，不推断中规车辆的保修政策。",
+    "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10241531-0001.pdf"
+  },
+  "67": {
+    "type": "原理",
+    "title": "大陆轮胎 · 自支撑缺气保用轮胎（SSR）",
+    "scope": "用加固胎侧解释失压后怎样减少轮辋与路面对胎壁的挤压。属于结构示例，不指认原装轮胎品牌或承诺续行距离。",
+    "url": "https://www.continental-tires.com/products/car/continental-tire-technologies/runflat-tires"
+  },
+  "68": {
+    "type": "技术",
+    "title": "奔驰 StarTuned · M274 增压控制与气路（2024 年 1 月）",
+    "scope": "文中标明 253 底盘 GLC 的气路图与 GLC 300 案例。用于核对液冷中冷器、低温散热器及电泵、废气旁通阀的真空执行器和踏板信号，不移植美规故障阈值。",
+    "url": "https://automotivetechinfo.com/2024/01/addressing-some-common-codes-and-complaints-with-the-mercedes-benz-m274-turbocharger-engine"
+  },
+  "69": {
+    "type": "技术",
+    "title": "奔驰 StarTuned · M274 Tour: Tips and Tricks（2021 年 9 月）",
+    "scope": "美国市场 M274 2.0 L 技术综述。区分乘用车与厢式车的中冷形式，核对真空泵、歧管内储气腔、进气凸轮轴驱动高压泵和独立机油泵链。",
+    "url": "https://automotivetechinfo.com/2021/09/mercedes-benz-m274-tour-tips-and-tricks"
+  },
+  "70": {
+    "type": "原理",
+    "title": "MIT 2.972 · How a Differential Works",
+    "scope": "Ali Pearlman 的课程报告。对照直行与转弯时小齿轮相对壳体的运动，以及大齿圈与左右半轴的转速关系。不据此判定 X253 桥内齿数。",
+    "url": "https://web.mit.edu/2.972/www/reports/differential/differential.html"
+  },
+  "71": {
+    "type": "原理",
+    "title": "小原齿轮 KHK · 锥齿轮几何关系",
+    "scope": "Calculation of Gear Dimensions §4.4，图 4.8–4.10、表 4.16：相交轴、节锥角与锥距。演示为自绘直齿锥齿轮，不代表实车齿面。",
+    "url": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/calculation_gear_dimensions.html"
+  },
+  "72": {
+    "type": "原理",
+    "title": "Ramsey · Inverted Tooth Chains and Sprockets",
+    "scope": "Silent Chain Fundamentals 的 Chain Construction、Driving Links、Guide Links、Pins and Joints：齿形链靠工作链板与链轮啮合，导向片保持侧向位置，销轴允许链节转折。仅借用构造原理。",
+    "url": "https://ramseychain.com/download/literature/catalogs/pt_chain_master/A4_PT_English_web.pdf"
+  },
+  "73": {
+    "type": "原理",
+    "title": "Schaeffler · Hydraulic variable cam phasing",
+    "scope": "第 15 章，图 2、3：叶片式调相器、电磁阀或中央阀与发动机油路。对照 [9] 印刷页 24–25 理解相位控制，不推定 M274.920 的叶片数、阀型及控制标定。",
+    "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/Schaeffler_Kolloquium_2010_15_en.pdf"
+  },
+  "74": {
+    "type": "原理",
+    "title": "OpenStax · College Physics 2e · Rotation Angle and Angular Velocity",
+    "scope": "6.1 节，式 6.8 和 6.9：切向速率 v = rω。用于多楔带无滑动时的节线速度和等效轮速换算，非奔驰带轮尺寸或转速标定。",
+    "url": "https://openstax.org/books/college-physics-2e/pages/6-1-rotation-angle-and-angular-velocity"
+  },
+  "75": {
+    "type": "原理",
+    "title": "Brose · Technology for vehicle doors and liftgates",
+    "scope": "Cable window regulator、Power liftgate drive：单轨或双轨拉索式车窗、单侧或双侧丝杠等尾门驱动方案。仅说明可能的结构，不代表 X253 的配套供应商或具体总成。",
+    "url": "https://www.brose.com/de-en/products/technology-for-vehicle-doors-and-liftgates/"
+  },
+  "76": {
+    "type": "原理",
+    "title": "Stevens Institute of Technology · ME 345 · Frank Fisher",
+    "scope": "Analysis of a 4 Bar Crank-Rocker Mechanism Using SolidWorks Motion，第 3 页起：固定杆、曲柄、连杆与摇杆及整转条件。教学机构的杆长、双臂同步和装配分支另行设定。",
+    "url": "https://personal.stevens.edu/~ffisher/me345/4bar_veloc_wiper_Feb13.pdf"
+  },
+  "77": {
+    "type": "原理",
+    "title": "igus · Convert Rotary to Linear Motion",
+    "scope": "Lead vs. pitch：导程是丝杠每转一圈时螺母的轴向行程。剖面为单头螺纹示例，非原车螺距、螺纹规格或防夹策略。",
+    "url": "https://toolbox.igus.com/tech-talks/convert-rotational-to-linear-motion/"
+  },
+  "78": {
+    "type": "原理",
+    "title": "OpenStax · College Physics 2e · 功与动能",
+    "scope": "7.2 节：合力做功等于动能的变化。用于制动动能与理想吸能台车；质量、恒定等效力和压溃行程均为示例，不是碰撞测试。",
+    "url": "https://openstax.org/books/college-physics-2e/pages/7-2-kinetic-energy-and-the-work-energy-theorem"
+  },
+  "79": {
+    "type": "原理",
+    "title": "OpenStax · College Physics 2e · 比热容与温度变化",
+    "scope": "14.2 节，式 14.2：无相变时 Q = mcΔT。实验对单位时间流过的液体使用这一关系，以质量流量加权计算混合温度。",
+    "url": "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity"
+  },
+  "80": {
+    "type": "原理",
+    "title": "OpenStax · College Physics 2e · 热泵与制冷机",
+    "scope": "15.5 节，式 15.43 及其前后：制冷性能系数与冷端吸热、热端放热和输入功的关系。按稳定循环折算为功率。",
+    "url": "https://openstax.org/books/college-physics-2e/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators"
+  },
+  "81": {
+    "type": "原理",
+    "title": "OpenStax · College Physics 2e · 欧姆定律",
+    "scope": "20.2 节，式 20.14：电压、电流和电阻的关系。实验使用简化串联电路，电动势、反电势和各段电阻另设，不是起动系统的检测规范。",
+    "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits"
+  }
+}

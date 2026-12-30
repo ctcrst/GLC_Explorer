@@ -1,0 +1,22 @@
+{
+  "name": "x253-mechanical-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://ctcrst.github.io/GLC_Explorer/",
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test --test-concurrency=3 tests/*.test.mjs",
+    "check": "npm test && npm run build && node tests/browser.mjs",
+    "test:showroom": "node tests/showroom.mjs",
+    "test:render": "node tests/render.mjs",
+    "check:deep": "npm run check && npm run test:render && npm run test:showroom -- --deep"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.56.1",
+    "three": "0.180.0"
+  }
+}

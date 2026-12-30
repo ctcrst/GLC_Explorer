@@ -1,0 +1,4 @@
+# Review the build sources rather than the generated scripts, shaders and WebP data.
+/index.html text eol=lf linguist-generated=true -diff
+*.webp binary
+*.png binary
